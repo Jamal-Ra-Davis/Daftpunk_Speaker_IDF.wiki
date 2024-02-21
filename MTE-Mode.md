@@ -21,8 +21,23 @@ MTE mode can be enabled via menuconfig with the following sequence:
 4. Press `S` to save and then exit
 
 
-- Enabling MTE mode via menuconfig
-- Setting up Wifi info
-- Running Command Shell
-- Shell commands and example usage
+## Command Shell
+
+### <u>Command Shell APIs</u>
+### Echo Command
+- **Description:** Sends string to device and echoes the response back
+- **Arguments:**
+   - echo_string: String to be echoed back 
+- **Usage:**
+
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/c92c3998-589e-4282-9efb-6550199baff3)`
+
+### CRC Command
+- **Description:** Calculates CRC-16 for a given input buffer
+- **Arguments:**
+   - input: Input string to be converted to bytearray and used to perform CRC 
+- **Usage:**
+
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/d8edcf87-77b4-468d-b2b3-f7bf00724bae)
+
 
