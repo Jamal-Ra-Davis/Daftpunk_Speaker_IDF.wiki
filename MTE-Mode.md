@@ -26,6 +26,7 @@ MTE mode can be enabled via menuconfig with the following sequence:
 ### <u>Command Shell APIs</u>
 ### Echo Command
 - **Description:** Sends string to device and echoes the response back
+- **Command Format:** echo <echo_string>
 - **Arguments:**
    - echo_string: String to be echoed back 
 - **Usage:**
@@ -34,10 +35,28 @@ MTE mode can be enabled via menuconfig with the following sequence:
 
 ### CRC Command
 - **Description:** Calculates CRC-16 for a given input buffer
+- **Command Format:** crc <input>
 - **Arguments:**
    - input: Input string to be converted to bytearray and used to perform CRC 
 - **Usage:**
 
 ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/d8edcf87-77b4-468d-b2b3-f7bf00724bae)
+
+### NVM Write
+- **Description:** Writes specified file into fixed NVM location on device
+- **Command Format:** nvm_write <file_path>
+- **Arguments:**
+   - file_path: Path of file to be written to NVM
+- **Usage:**
+
+### Write Audio Asset
+- **Description:** Writes specified audio file to NVM on device
+- **Command Format:** write_audio_asset <Audio ID (0 - 7)> <file_path> <filename_dev>
+- **Arguments:**
+   - Audio ID: Audio reference ID for the audio file.
+   - File Path: Path of the audio file to be written to NVM
+   - File Name Device: Name of the file saved into NVM's filesystem
+- **Usage:**
+
 
 
