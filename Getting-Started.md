@@ -1,0 +1,2 @@
+- Installing ESP-IDF
+- Menuconfig settings
