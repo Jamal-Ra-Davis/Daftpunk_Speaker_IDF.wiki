@@ -99,7 +99,9 @@ While the system is flashed with the MTE image, the system can be connected to v
 
 ## Converting Audio to raw with Audacity
 - Open audio file with Audacity
-- Set `Project Rate (Hz)` to 44100
+- In lower-left corner, set `Project Rate (Hz)` to 44100
+    
+    ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/8a379111-c90d-4ae9-9244-e4d762a70183)
 - Navigate to `File` -> `Export` -> `Export Audio`
 - In the `Save as type:` dropdown, select `Other uncompressed files`
 - In the `Header:` dropdown, select `RAW (header-less)`
