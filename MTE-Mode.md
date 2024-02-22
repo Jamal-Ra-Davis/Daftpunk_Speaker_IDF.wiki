@@ -69,6 +69,7 @@ _Note: Audio file must be in raw format (Signed 16-bit PCM, Little Endian, Stere
 ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/2f67c5c7-592d-44d8-9dc4-b11cfbcc67e0)
 
 ## Converting Audio to raw with Audacity
+- Open audio file with Audacity
 - Set `Project Rate (Hz)` to 44100
 - Navigate to `File` -> `Export` -> `Export Audio`
 - In the `Save as type:` dropdown, select `Other uncompressed files`
