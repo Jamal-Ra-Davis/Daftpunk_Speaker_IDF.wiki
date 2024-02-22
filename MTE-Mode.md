@@ -76,5 +76,6 @@ _Note: Audio file must be in raw format (Signed 16-bit PCM, Little Endian, Stere
 - In the `Encoding:` dropdown, select `Signed 16-bit PCM`
 - Give the file a name and save
 
-![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/7b908c8e-b5d4-48ca-90c8-beaa4be7eeae)
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/c81c2e0a-3704-4b63-8a99-d643cb154ab0)
+
 
