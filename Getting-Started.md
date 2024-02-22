@@ -16,7 +16,7 @@
 --------------------------
 
 # Menuconfig Setup
-- With ESP-IDF installed, open ESP-IDF command shell and navigate to Daftpunk_Speaker_IDF directory
+- With ESP-IDF installed, open ESP-IDF command shell and navigate to `Daftpunk_Speaker_IDF` directory
 - Run `idf.py menuconfig` to  open config settings
 - Change partition table size:
     - Navigate to and select `Partition Table` -> `Partition Table (*)` -> `Single factory app (large), no OTA`
