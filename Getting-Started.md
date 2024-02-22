@@ -1,2 +1,2 @@
 - Installing ESP-IDF
-- Menuconfig settings
+- Menuconfig settings: App size, I2S pins
