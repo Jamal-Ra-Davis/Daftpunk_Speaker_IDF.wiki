@@ -1,10 +1,4 @@
-- Installing ESP-IDF v4.4
-- Menuconfig settings: App size, I2S pins
-- Python dependencies for Shell
-    - pip install crc16
-    - pip install alive_progress
-
-
+# ESP-IDF (v4.4) Installation 
 - Refer to [Standard Setup of Toolchain for Windows](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/windows-setup.html) to install version v4.4 of ESP-IDF
 - Recommend using Universal Online Installer:
 
@@ -46,5 +40,10 @@
     
     ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/5a3bc642-8565-4700-8cc3-70faf493102f)
 - Connect device via USB and make note of the serial port that enumerates when it's connected. _Note: In my case, it enumerates as `COM4`._
-- Run `idf.py -p (PORT) flash monitor` where `(PORT)` is the serial port that was determined in the previous step
+- To flash device, run `idf.py -p (PORT) flash monitor` where `(PORT)` is the serial port that was determined in the previous step
+- If flashing was successful, the system should execute it's boot sequence and you should see corresponding logs
 
+
+# Install Python Dependencies for Command Shell
+- `pip install crc16`
+- `pip install alive_progress` 
