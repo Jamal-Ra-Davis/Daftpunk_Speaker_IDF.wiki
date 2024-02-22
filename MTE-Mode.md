@@ -28,7 +28,7 @@ MTE mode can be enabled via menuconfig with the following sequence:
 - **Description:** Sends string to device and echoes the response back
 - **Command Format:** echo <echo_string>
 - **Arguments:**
-   - echo_string: String to be echoed back 
+   - **echo_string:** String to be echoed back 
 - **Usage:**
 
 ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/c92c3998-589e-4282-9efb-6550199baff3)`
@@ -37,7 +37,7 @@ MTE mode can be enabled via menuconfig with the following sequence:
 - **Description:** Calculates CRC-16 for a given input buffer
 - **Command Format:** crc <input>
 - **Arguments:**
-   - input: Input string to be converted to bytearray and used to perform CRC 
+   - **input:** Input string to be converted to bytearray and used to perform CRC 
 - **Usage:**
 
 ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/d8edcf87-77b4-468d-b2b3-f7bf00724bae)
@@ -46,17 +46,24 @@ MTE mode can be enabled via menuconfig with the following sequence:
 - **Description:** Writes specified file into fixed NVM location on device
 - **Command Format:** nvm_write <file_path>
 - **Arguments:**
-   - file_path: Path of file to be written to NVM
+   - **file_path:** Path of file to be written to NVM
 - **Usage:**
 
 ### Write Audio Asset
-- **Description:** Writes specified audio file to NVM on device
+- **Description:** Writes specified audio file to NVM on device. _Note: Audio file must be in raw format (Signed 32-bit PCM, Little Endian, mono, 44.1KHz Sample Rate). See misc tab for instructions on converting files with Audacity_
 - **Command Format:** write_audio_asset <Audio ID (0 - 7)> <file_path> <filename_dev>
 - **Arguments:**
-   - Audio ID: Audio reference ID for the audio file.
-   - File Path: Path of the audio file to be written to NVM
-   - File Name Device: Name of the file saved into NVM's filesystem
+   - **Audio ID:** Audio reference ID for the audio file.
+   - **File Path:** Path of the audio file to be written to NVM
+   - **File Name Device:** Name of the file saved into NVM's filesystem
 - **Usage:**
 
+### Get Audio Meta Data
+- **Description:** Prints audio metadata for each audio slot
+- **Command Format:** get_audio_metadata
+- **Arguments:** None
+- **Usage:**
+
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/2f67c5c7-592d-44d8-9dc4-b11cfbcc67e0)
 
 
