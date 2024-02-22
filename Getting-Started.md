@@ -1,3 +1,3 @@
-- Installing ESP-IDF
+- Installing ESP-IDF v4.4
 - Menuconfig settings: App size, I2S pins
 - Python dependencies for Shell
