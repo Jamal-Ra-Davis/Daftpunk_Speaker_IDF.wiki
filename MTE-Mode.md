@@ -22,6 +22,12 @@ MTE mode can be enabled via menuconfig with the following sequence:
 
 
 ## Command Shell
+### <u>Running Command Shell</u>
+While the system is flashed with the MTE image, the system can be connected to via WiFi and execute test/provisioning commands it receives. The command shell can be used as an interface to send these commands.
+- Navigate to `Scripts` directory inside `Daftpunk_Speaker_IDF`
+- Run `cmd_test.py` to open command shell
+- Run the `help` command to see what commands are available. _Note: Commands are documented below_
+    ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/fab9a802-c645-4d31-b4db-9339146d874c)
 
 ### <u>Command Shell APIs</u>
 ### Echo Command
