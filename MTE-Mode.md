@@ -50,7 +50,9 @@ MTE mode can be enabled via menuconfig with the following sequence:
 - **Usage:**
 
 ### Write Audio Asset
-- **Description:** Writes specified audio file to NVM on device. _Note: Audio file must be in raw format (Signed 32-bit PCM, Little Endian, mono, 44.1KHz Sample Rate). See misc tab for instructions on converting files with Audacity_
+- **Description:** Writes specified audio file to NVM on device. 
+
+_Note: Audio file must be in raw format (Signed 16-bit PCM, Little Endian, Stereo, 44.1KHz Sample Rate). See misc tab for instructions on converting files with Audacity_
 - **Command Format:** write_audio_asset <Audio ID (0 - 7)> <file_path> <filename_dev>
 - **Arguments:**
    - **Audio ID:** Audio reference ID for the audio file.
@@ -66,4 +68,13 @@ MTE mode can be enabled via menuconfig with the following sequence:
 
 ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/2f67c5c7-592d-44d8-9dc4-b11cfbcc67e0)
 
+## Converting Audio to raw with Audacity
+- Set `Project Rate (Hz)` to 44100
+- Navigate to `File` -> `Export` -> `Export Audio`
+- In the `Save as type:` dropdown, select `Other uncompressed files`
+- In the `Header:` dropdown, select `RAW (header-less)`
+- In the `Encoding:` dropdown, select `Signed 16-bit PCM`
+- Give the file a name and save
+
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/7b908c8e-b5d4-48ca-90c8-beaa4be7eeae)
 
