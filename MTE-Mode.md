@@ -52,13 +52,15 @@ MTE mode can be enabled via menuconfig with the following sequence:
 ### Write Audio Asset
 - **Description:** Writes specified audio file to NVM on device. 
 
-_Note: Audio file must be in raw format (Signed 16-bit PCM, Little Endian, Stereo, 44.1KHz Sample Rate). See misc tab for instructions on converting files with Audacity_
+>_Note: Audio file must be in raw format (Signed 16-bit PCM, Little Endian, Stereo, 44.1KHz Sample Rate). See below for instructions on converting files with Audacity_
 - **Command Format:** write_audio_asset <Audio ID (0 - 7)> <file_path> <filename_dev>
 - **Arguments:**
    - **Audio ID:** Audio reference ID for the audio file.
    - **File Path:** Path of the audio file to be written to NVM
    - **File Name Device:** Name of the file saved into NVM's filesystem
 - **Usage:**
+
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/0de98125-c763-4ce7-806d-15d9ad6b1c34)
 
 ### Get Audio Meta Data
 - **Description:** Prints audio metadata for each audio slot
