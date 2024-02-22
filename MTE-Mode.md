@@ -49,6 +49,9 @@ MTE mode can be enabled via menuconfig with the following sequence:
    - **file_path:** Path of file to be written to NVM
 - **Usage:**
 
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/446e646c-5a85-4ff7-8024-557e10395c25)
+
+
 ### Write Audio Asset
 - **Description:** Writes specified audio file to NVM on device. 
 
@@ -70,6 +73,24 @@ MTE mode can be enabled via menuconfig with the following sequence:
 
 ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/2f67c5c7-592d-44d8-9dc4-b11cfbcc67e0)
 
+### Play Audio Asset
+- **Description:** Plays specificed audio file based on Audio ID
+- **Command Format:** play_audio_asset <Audio ID (0 - 7)>
+- **Arguments:**
+   - **Audio ID:** Audio reference ID for the audio file
+- **Usage:**
+
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/e21c8965-1ed0-4912-b04e-044bdaf984bb)
+
+### Erase NVM
+- **Description:** Formats flash storage and erases all NVM data
+- **Command Format:** nvm_erase_chip
+- **Arguments:** None
+- **Usage:**
+
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/284f378b-57ad-4c99-9a66-39a17e755ec2)
+
+
 ## Converting Audio to raw with Audacity
 - Open audio file with Audacity
 - Set `Project Rate (Hz)` to 44100
@@ -80,5 +101,7 @@ MTE mode can be enabled via menuconfig with the following sequence:
 - Give the file a name and save
 
 ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/c81c2e0a-3704-4b63-8a99-d643cb154ab0)
+
+
 
 
