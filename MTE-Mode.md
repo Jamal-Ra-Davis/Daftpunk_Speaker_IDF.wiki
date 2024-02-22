@@ -37,7 +37,7 @@ While the system is flashed with the MTE image, the system can be connected to v
    - **echo_string:** String to be echoed back 
 - **Usage:**
 
-![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/c92c3998-589e-4282-9efb-6550199baff3)`
+![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/c92c3998-589e-4282-9efb-6550199baff3)
 
 ### CRC Command
 - **Description:** Calculates CRC-16 for a given input buffer
@@ -56,7 +56,6 @@ While the system is flashed with the MTE image, the system can be connected to v
 - **Usage:**
 
 ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/446e646c-5a85-4ff7-8024-557e10395c25)
-
 
 ### Write Audio Asset
 - **Description:** Writes specified audio file to NVM on device. 
@@ -96,7 +95,6 @@ While the system is flashed with the MTE image, the system can be connected to v
 
 ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/284f378b-57ad-4c99-9a66-39a17e755ec2)
 
-
 ## Converting Audio to raw with Audacity
 - Open audio file with Audacity
 - In lower-left corner, set `Project Rate (Hz)` to 44100
@@ -109,7 +107,3 @@ While the system is flashed with the MTE image, the system can be connected to v
     - Give the file a name and save
 
     ![image](https://github.com/Jamal-Ra-Davis/Daftpunk_Speaker_IDF/assets/5514722/c81c2e0a-3704-4b63-8a99-d643cb154ab0)
-
-
-
-
