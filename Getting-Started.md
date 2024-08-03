@@ -1,3 +1,9 @@
+# Download project
+- Project can be downloaded via cloning the repo or by downloading it as a zip file
+- To download, navigate to "Code" page of github repo, click the "Code" button in the top right, and click to the "Download Zip" option
+- Extract the zip file at your desired location
+
+
 # ESP-IDF (v4.4) Installation 
 - Refer to [Standard Setup of Toolchain for Windows](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/windows-setup.html) to install version v4.4 of ESP-IDF
 - Recommend using Universal Online Installer:
