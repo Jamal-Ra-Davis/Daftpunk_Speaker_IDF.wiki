@@ -5,6 +5,8 @@
 
 
 # ESP-IDF (v4.4) Installation 
+- (Online installer doesn't have v4.4.6 anymore, need to use offline installer: https://github.com/espressif/idf-installer/releases/download/offline-4.4.6/esp-idf-tools-setup-offline-4.4.6.exe)
+- (Need to update screenshots for offline installer)
 - Refer to [Standard Setup of Toolchain for Windows](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/windows-setup.html) to install version v4.4 of ESP-IDF
 - Recommend using Universal Online Installer:
 
