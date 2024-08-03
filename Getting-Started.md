@@ -55,3 +55,9 @@
 # Install Python Dependencies for Command Shell
 - `pip install crc16`
 - `pip install alive_progress` 
+- `pip install pyyaml` 
+-> From CMD, run py -m pip install *
+-> Install visual studio code (https://visualstudio.microsoft.com/downloads/)
+-> Install python extension in Vs code
+-> error: Microsoft Visual C++ 14.0 is required. Get it with "Microsoft Visual C++ Build Tools": https://visualstudio.microsoft.com/downloads/
+--> https://visualstudio.microsoft.com/visual-cpp-build-tools/
